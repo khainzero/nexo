@@ -120,16 +120,16 @@ When a connection uses an insecure protocol version, the tab shows an open padlo
 
 ## Downloads
 
-Current version: **1.0.0-beta.1**. All versions are on [Releases](https://github.com/khainzero/nexo/releases).
+Current version: **1.0.0-beta.2**. All versions are on [Releases](https://github.com/khainzero/nexo/releases).
 
 | System | File |
 | --- | --- |
-| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.1_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.1/Nexo_1.0.0-beta.1_universal.dmg) |
-| **Windows** (installer) | [Nexo_1.0.0-beta.1_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.1/Nexo_1.0.0-beta.1_x64-setup.exe) |
-| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.1_x64-portable.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.1/Nexo_1.0.0-beta.1_x64-portable.exe) |
-| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.1_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.1/Nexo_1.0.0-beta.1_amd64.deb) |
-| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.1-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.1/Nexo-1.0.0-beta.1-1.x86_64.rpm) |
-| **Linux** any distribution | [Nexo_1.0.0-beta.1_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.1/Nexo_1.0.0-beta.1_amd64.AppImage) |
+| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.2_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.2/Nexo_1.0.0-beta.2_universal.dmg) |
+| **Windows** (installer) | [Nexo_1.0.0-beta.2_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.2/Nexo_1.0.0-beta.2_x64-setup.exe) |
+| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.2_x64-portable.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.2/Nexo_1.0.0-beta.2_x64-portable.exe) |
+| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.2_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.2/Nexo_1.0.0-beta.2_amd64.deb) |
+| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.2-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.2/Nexo-1.0.0-beta.2-1.x86_64.rpm) |
+| **Linux** any distribution | [Nexo_1.0.0-beta.2_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.2/Nexo_1.0.0-beta.2_amd64.AppImage) |
 
 ## Requirements
 
