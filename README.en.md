@@ -12,6 +12,8 @@
 <p align="center">
   <a href="#downloads"><b>Downloads</b></a> ·
   <a href="#features">Features</a> ·
+  <a href="#changelog">Changelog</a> ·
+  <a href="#license">License</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#installation">Installation</a> ·
   <a href="README.md">Español</a>
@@ -30,6 +32,40 @@ Nexo brings together the terminals, remote desktops and file transfers a system 
 It is built for real networks with equipment of every age: besides the current version of each protocol, it supports legacy versions for routers, switches, NAS devices and older servers, and always warns when a connection is not secure.
 
 The application is native and lightweight (Rust core), with an English and Spanish interface and light or dark theme.
+
+## Changelog
+
+The highlights of each version. Full details are on [Releases](https://github.com/khainzero/nexo/releases).
+
+### 1.0.0-beta.6 · December 15, 2026
+- **Free software**: Nexo is now licensed under GPL-3.0-or-later. Every release includes its source code (`Nexo_<version>_source.zip`) and the app shows its license and those of third-party components.
+- **Status bar** with the remote machine usage (CPU, memory, disk) and the connection quality (latency, frames per second, traffic) for every protocol; RDP to Windows shows usage via WinRM with the same credentials.
+- **Full-screen RDP and VNC**: a button bar appears when the mouse reaches the top edge.
+- Network devices: **MAC** shown and copyable, and **export** the list to JSON, CSV, TXT or PDF. Device ports now checks all ports by default.
+- Folders get a right-click menu (rename, delete, new session inside); passwords easier to see while typing; Nexo icon on the `.dmg` volume.
+- The Windows portable version is downloaded and updated as a `.zip`.
+
+### 1.0.0-beta.5 · December 15, 2026
+- **SSH offline mode**: if the connection drops, the tab stays open and Nexo reconnects by itself; with tmux or screen on the server, the same session is resumed. Anything typed while offline is discarded.
+- **Direct copy between servers**: drag files from one panel to another, with any combination of SFTP, SCP, SMB, FTP and FTPS.
+- **Encrypted clipboard history**, off by default. Anything that looks like a password is not stored.
+- **Linux**: Arch package (`.pkg.tar.zst`); each format (deb, rpm, Arch, AppImage) updates in its own format.
+- Fixes: FTPS with two servers on the same host, `exit` ends the session without reconnecting, dragging no longer selects text.
+- First version delivered by automatic update from beta 4.
+
+### 1.0.0-beta.4 · December 13, 2026
+- **Automatic updates**, configurable in Settings › Updates; the Windows portable version updates in its own folder.
+- Remote desktop and VNC reconnect by themselves when the connection is lost.
+- Network devices: always finds every device and its ports (/24 in about 11 s); web pages of old routers and switches get their link.
+
+### 1.0.0-beta.2 · December 11, 2026
+- 10-step guided **tutorial**.
+- Network devices: results appear as they are found, web pages with protocol and port, and services that open a pre-filled "New session".
+- Faster device discovery; RDP stable when maximizing and restoring; password prompts always centered.
+
+### 1.0.0-beta.1 · December 7, 2026
+- First beta. Network devices also finds firewalled or sleeping devices, with their web page verified.
+- Movable floating windows, disabled buttons that explain why, and sharp icons on Windows.
 
 ## Features
 
@@ -63,13 +99,16 @@ When a connection uses an insecure protocol version, the tab shows an open padlo
 - Saved commands, per session or global, run with one click.
 - Session recording to file, manual or automatic.
 - On-connect actions: commands run when the session opens.
-- Remote server usage (CPU, memory and disk) in a strip inside the terminal.
+- Remote machine usage (CPU, memory and disk) and connection quality in the status bar, for every protocol.
+- Offline mode: if the SSH connection drops, Nexo reconnects by itself and, with tmux or screen on the server, resumes the same session.
+- Encrypted clipboard history (off by default) to paste into another session what was copied earlier.
 - Connection diagnostics: checks name resolution, network path and port when something fails.
 
 ### Files
 
 - Dual-pane file browser, local computer and server, with drag and drop.
 - The file pane follows the terminal's working directory.
+- Direct copy between two servers by dragging from one panel to the other (SFTP, SCP, SMB, FTP and FTPS, in any combination).
 - Remote editing: double-click a file to open it in the local editor; on save, it is uploaded to the server.
 
 ### Advanced SSH
@@ -120,16 +159,18 @@ When a connection uses an insecure protocol version, the tab shows an open padlo
 
 ## Downloads
 
-Current version: **1.0.0-beta.4**. All versions are on [Releases](https://github.com/khainzero/nexo/releases).
+Current version: **1.0.0-beta.6**. All versions are on [Releases](https://github.com/khainzero/nexo/releases).
 
 | System | File |
 | --- | --- |
-| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.4_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.4/Nexo_1.0.0-beta.4_universal.dmg) |
-| **Windows** (installer) | [Nexo_1.0.0-beta.4_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.4/Nexo_1.0.0-beta.4_x64-setup.exe) |
-| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.4_x64-portable.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.4/Nexo_1.0.0-beta.4_x64-portable.exe) |
-| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.4_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.4/Nexo_1.0.0-beta.4_amd64.deb) |
-| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.4-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.4/Nexo-1.0.0-beta.4-1.x86_64.rpm) |
-| **Linux** any distribution | [Nexo_1.0.0-beta.4_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.4/Nexo_1.0.0-beta.4_amd64.AppImage) |
+| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.6_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_universal.dmg) |
+| **Windows** (installer) | [Nexo_1.0.0-beta.6_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_x64-setup.exe) |
+| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.6_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_x64-portable.zip) |
+| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.6_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_amd64.deb) |
+| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.6-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo-1.0.0-beta.6-1.x86_64.rpm) |
+| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.6-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/nexo-1.0.0beta.6-1-x86_64.pkg.tar.zst) |
+| **Linux** any distribution | [Nexo_1.0.0-beta.6_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_amd64.AppImage) |
+| **Source code** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.6_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_source.zip) |
 
 ## Requirements
 
@@ -141,12 +182,18 @@ Current version: **1.0.0-beta.4**. All versions are on [Releases](https://github
 
 **macOS.** Open the `.dmg` and drag Nexo to Applications. This version is not notarized by Apple, so macOS blocks it the first time. To allow it: System Settings › Privacy & Security › "Open Anyway". On macOS 15 or later, also accept local network access when prompted; without it, hosts on the network cannot be reached.
 
-**Windows.** Run the installer, or the portable `.exe` directly. If SmartScreen shows a warning: "More info" › "Run anyway".
+**Windows.** Run the installer, or unzip the portable `.zip` and open `Nexo-portable.exe` (it updates in its folder without changing its name). If SmartScreen shows a warning: "More info" › "Run anyway".
 
-**Linux.** Install the package with the distribution's package manager (`sudo apt install ./Nexo_*.deb` or `sudo dnf install ./Nexo-*.rpm`). The AppImage needs no installation: make it executable (`chmod +x Nexo_*.AppImage`) and run it.
+**Linux.** Install the package with the distribution's package manager (`sudo apt install ./Nexo_*.deb` or `sudo dnf install ./Nexo-*.rpm` or `sudo pacman -U nexo-*.pkg.tar.zst`). The AppImage needs no installation: make it executable (`chmod +x Nexo_*.AppImage`) and run it.
 
 ## Project status
 
 Nexo is in **beta**. The features described are working and are tested on every release against real servers on macOS, Windows and Linux, but bugs are possible. Bug reports and suggestions are welcome in [Issues](https://github.com/khainzero/nexo/issues); Help › System information shows the exact version to include.
 
 This repository publishes Nexo releases.
+
+## License
+
+Nexo is free software, released under the [GNU General Public License v3.0 or later](LICENSE) (`GPL-3.0-or-later`). Copyright © 2026 Marcos Plaza Carmona.
+
+The corresponding source code for each version, starting with 1.0.0-beta.6, is attached to its release as `Nexo_<version>_source.zip`. Third-party component licenses are included in the app (Help › System information) and in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
