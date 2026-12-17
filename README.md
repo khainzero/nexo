@@ -35,6 +35,12 @@ La aplicación es nativa y ligera (núcleo en Rust), con interfaz en español e 
 
 Lo más importante de cada versión. El detalle completo está en [Releases](https://github.com/khainzero/nexo/releases).
 
+### 1.0.0-beta.7 · 17 de diciembre de 2026
+- **Campana de avisos** junto a Ajustes: versiones nuevas, conexiones que se cortan o no se pueden abrir (con «Reintentar»), copias entre servidores terminadas, equipos nuevos en la red y discos de servidores casi llenos. Se guardan 30 días en el equipo.
+- **Aviso de versión nueva al abrir Nexo**, con sus novedades; nunca se instala nada sin pulsar «Actualizar y reiniciar». La búsqueda se hace solo al arrancar y se configura únicamente en Ajustes › Actualizaciones.
+- Al exportar la lista de equipos, el nombre del archivo incluye el rango de red.
+- Correcciones: la portable de Windows guardada en «Archivos de programa» pide permiso para actualizarse en vez de fallar; uso de un Mac remoto; rutas de disco largas; enlaces de la licencia en tema oscuro; la barra inferior se ajusta mejor al ancho de la ventana.
+
 ### 1.0.0-beta.6 · 15 de diciembre de 2026
 - **Software libre**: Nexo pasa a la licencia GPL-3.0-or-later. Cada release incluye su código fuente (`Nexo_<versión>_source.zip`) y la app muestra la licencia y las de los componentes de terceros.
 - **Barra inferior** con el uso del equipo remoto (CPU, memoria, disco) y la calidad de la conexión (latencia, imágenes por segundo, tráfico) para todos los protocolos; RDP a Windows muestra el uso por WinRM con las mismas credenciales.
@@ -52,7 +58,7 @@ Lo más importante de cada versión. El detalle completo está en [Releases](htt
 - Primera versión que llega por actualización automática desde la beta 4.
 
 ### 1.0.0-beta.4 · 13 de diciembre de 2026
-- **Actualizaciones automáticas** configurables en Ajustes › Actualizaciones; la versión portable de Windows se actualiza en su propia carpeta.
+- **Actualizaciones automáticas**: Nexo busca versiones nuevas al abrirse y avisa desde la campana; nunca instala sin preguntar; la versión portable de Windows se actualiza en su propia carpeta.
 - Escritorio remoto y VNC se reconectan solos si se pierde la conexión.
 - Equipos de la red: encuentra siempre todos los equipos y sus puertos (/24 en unos 11 s); webs de routers y switches antiguos con su enlace.
 
@@ -157,18 +163,18 @@ Cuando una conexión usa una versión insegura del protocolo, la pestaña muestr
 
 ## Descargas
 
-Versión actual: **1.0.0-beta.6**. Todas las versiones están en [Releases](https://github.com/khainzero/nexo/releases).
+Versión actual: **1.0.0-beta.7**. Todas las versiones están en [Releases](https://github.com/khainzero/nexo/releases).
 
 | Sistema | Archivo |
 | --- | --- |
-| **macOS** (Intel y Apple Silicon) | [Nexo_1.0.0-beta.6_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_universal.dmg) |
-| **Windows** (instalador) | [Nexo_1.0.0-beta.6_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_x64-setup.exe) |
-| **Windows** (portable, sin instalación) | [Nexo_1.0.0-beta.6_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_x64-portable.zip) |
-| **Linux** Debian, Ubuntu y derivadas | [Nexo_1.0.0-beta.6_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_amd64.deb) |
-| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.6-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo-1.0.0-beta.6-1.x86_64.rpm) |
-| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.6-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/nexo-1.0.0beta.6-1-x86_64.pkg.tar.zst) |
-| **Linux** cualquier distribución | [Nexo_1.0.0-beta.6_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_amd64.AppImage) |
-| **Código fuente** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.6_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.6/Nexo_1.0.0-beta.6_source.zip) |
+| **macOS** (Intel y Apple Silicon) | [Nexo_1.0.0-beta.7_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_universal.dmg) |
+| **Windows** (instalador) | [Nexo_1.0.0-beta.7_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_x64-setup.exe) |
+| **Windows** (portable, sin instalación) | [Nexo_1.0.0-beta.7_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_x64-portable.zip) |
+| **Linux** Debian, Ubuntu y derivadas | [Nexo_1.0.0-beta.7_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_amd64.deb) |
+| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.7-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo-1.0.0-beta.7-1.x86_64.rpm) |
+| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.7-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/nexo-1.0.0beta.7-1-x86_64.pkg.tar.zst) |
+| **Linux** cualquier distribución | [Nexo_1.0.0-beta.7_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_amd64.AppImage) |
+| **Código fuente** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.7_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_source.zip) |
 
 ## Requisitos
 
