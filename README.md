@@ -35,6 +35,16 @@ La aplicación es nativa y ligera (núcleo en Rust), con interfaz en español e 
 
 Lo más importante de cada versión. El detalle completo está en [Releases](https://github.com/khainzero/nexo/releases).
 
+### 1.0.0-beta.8 · 30 de diciembre de 2026
+- **Conexión rápida**: el botón del rayo conecta sin guardar nada; la sesión se puede guardar después desde la pestaña, sin cortar la conexión.
+- **Lista de sesiones nueva**: carpetas dentro de carpetas, que pueden estar vacías; las sesiones con una conexión iniciada se marcan con el color de su protocolo, y se puede filtrar por tipo, abiertas o favoritos.
+- **Barra de título integrada** en los tres sistemas, con el menú ☰ y el botón «Más» en ventanas estrechas. 23 temas más para el terminal.
+- **Escritorio remoto más ágil** al escribir, desplazarse y mover ventanas. Menos consumo, casi nulo con la ventana minimizada.
+- Uso de un Windows remoto: funciona con más equipos e indica el motivo si no puede leerse.
+- Linux: los paquetes funcionan también en Ubuntu 22.04, Debian 12 y Linux Mint 21.
+- Correcciones: ratón que se quedaba pulsado en el escritorio remoto, Bloq Mayús en Mac, conexiones que seguían abiertas al cerrar la pestaña, puertos de equipos lentos en «Equipos de la red», icono repetido en el Dock al actualizar y otras.
+- Limitación conocida: en RDP y VNC el portapapeles aún no se comparte con el equipo remoto. Está previsto para la próxima versión.
+
 ### 1.0.0-beta.7 · 17 de diciembre de 2026
 - **Campana de avisos** junto a Ajustes: versiones nuevas, conexiones que se cortan o no se pueden abrir (con «Reintentar»), copias entre servidores terminadas, equipos nuevos en la red y discos de servidores casi llenos. Se guardan 30 días en el equipo.
 - **Aviso de versión nueva al abrir Nexo**, con sus novedades; nunca se instala nada sin pulsar «Actualizar y reiniciar». La búsqueda se hace solo al arrancar y se configura únicamente en Ajustes › Actualizaciones.
@@ -90,7 +100,8 @@ Cuando una conexión usa una versión insegura del protocolo, la pestaña muestr
 
 ### Sesiones y organización
 
-- Carpetas, favoritos y búsqueda por nombre, host, usuario o carpeta.
+- Carpetas y subcarpetas, favoritos, filtros y búsqueda por nombre, host, usuario o carpeta.
+- Conexión rápida, sin guardar la sesión.
 - Indicador de disponibilidad junto a cada sesión: verde si el host responde, rojo si no.
 - Importación desde MobaXterm, PuTTY, KiTTY, mRemoteNG, SecureCRT, Remmina, archivos `.rdp`, `~/.ssh/config` y CSV (Royal TS, Termius y otros). Conserva las carpetas y nunca sobrescribe sesiones existentes.
 - Copia de seguridad y exportación de sesiones, sin contraseñas.
@@ -163,24 +174,24 @@ Cuando una conexión usa una versión insegura del protocolo, la pestaña muestr
 
 ## Descargas
 
-Versión actual: **1.0.0-beta.7**. Todas las versiones están en [Releases](https://github.com/khainzero/nexo/releases).
+Versión actual: **1.0.0-beta.8**. Todas las versiones están en [Releases](https://github.com/khainzero/nexo/releases).
 
 | Sistema | Archivo |
 | --- | --- |
-| **macOS** (Intel y Apple Silicon) | [Nexo_1.0.0-beta.7_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_universal.dmg) |
-| **Windows** (instalador) | [Nexo_1.0.0-beta.7_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_x64-setup.exe) |
-| **Windows** (portable, sin instalación) | [Nexo_1.0.0-beta.7_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_x64-portable.zip) |
-| **Linux** Debian, Ubuntu y derivadas | [Nexo_1.0.0-beta.7_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_amd64.deb) |
-| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.7-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo-1.0.0-beta.7-1.x86_64.rpm) |
-| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.7-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/nexo-1.0.0beta.7-1-x86_64.pkg.tar.zst) |
-| **Linux** cualquier distribución | [Nexo_1.0.0-beta.7_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_amd64.AppImage) |
-| **Código fuente** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.7_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_source.zip) |
+| **macOS** (Intel y Apple Silicon) | [Nexo_1.0.0-beta.8_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_universal.dmg) |
+| **Windows** (instalador) | [Nexo_1.0.0-beta.8_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_x64-setup.exe) |
+| **Windows** (portable, sin instalación) | [Nexo_1.0.0-beta.8_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_x64-portable.zip) |
+| **Linux** Debian, Ubuntu y derivadas | [Nexo_1.0.0-beta.8_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_amd64.deb) |
+| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.8-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo-1.0.0-beta.8-1.x86_64.rpm) |
+| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.8-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/nexo-1.0.0beta.8-1-x86_64.pkg.tar.zst) |
+| **Linux** cualquier distribución | [Nexo_1.0.0-beta.8_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_amd64.AppImage) |
+| **Código fuente** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.8_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_source.zip) |
 
 ## Requisitos
 
-- **macOS** 10.15 o posterior, Intel o Apple Silicon.
+- **macOS** 13 o posterior, Intel o Apple Silicon. En macOS 11 y 12 se puede instalar, pero no está probado.
 - **Windows** 10 u 11 de 64 bits. La versión portable necesita WebView2, incluido en Windows 11 y en Windows 10 actualizado; el instalador lo añade si falta.
-- **Linux** de 64 bits con WebKitGTK 4.1 (Ubuntu 22.04, Debian 12, Fedora 38 o posteriores).
+- **Linux** de 64 bits con WebKitGTK 4.1 (Ubuntu 22.04, Debian 12, Linux Mint 21, Fedora 43 o posteriores, y Arch).
 
 ## Instalación
 

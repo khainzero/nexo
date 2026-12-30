@@ -37,6 +37,16 @@ The application is native and lightweight (Rust core), with an English and Spani
 
 The highlights of each version. Full details are on [Releases](https://github.com/khainzero/nexo/releases).
 
+### 1.0.0-beta.8 · December 30, 2026
+- **Quick connection**: the lightning button connects without saving anything; the session can be saved later from its tab without dropping the connection.
+- **New session list**: folders inside folders, which can be empty; sessions with an open connection are marked with their protocol color, and the list can be filtered by type, open or favorites.
+- **Integrated title bar** on all three systems, with the ☰ menu and a "More" button in narrow windows. 23 more terminal themes.
+- **More responsive remote desktop** when typing, scrolling and moving windows. Lower resource usage, close to none while the window is minimized.
+- Remote Windows usage: works with more machines and gives the reason when it cannot be read.
+- Linux: the packages also run on Ubuntu 22.04, Debian 12 and Linux Mint 21.
+- Fixes: mouse button left pressed in the remote desktop, Caps Lock on Mac, connections left open after closing the tab, ports of slow devices in "Network devices", duplicate Dock icon after updating, and others.
+- Known limitation: in RDP and VNC the clipboard is not yet shared with the remote computer. It is planned for the next version.
+
 ### 1.0.0-beta.7 · December 17, 2026
 - **Notification bell** next to Settings: new versions, connections that drop or cannot be opened (with "Retry"), finished copies between servers, new devices on the network and nearly full server disks. Kept for 30 days on this computer.
 - **New version notice when Nexo opens**, with its release notes; nothing is installed until you click "Update and restart". Nexo checks only at startup, and the setting lives only in Settings › Updates.
@@ -92,7 +102,8 @@ When a connection uses an insecure protocol version, the tab shows an open padlo
 
 ### Sessions and organization
 
-- Folders, favorites and search by name, host, user or folder.
+- Folders and subfolders, favorites, filters and search by name, host, user or folder.
+- Quick connection, without saving the session.
 - Availability indicator next to each session: green when the host responds, red when it does not.
 - Import from MobaXterm, PuTTY, KiTTY, mRemoteNG, SecureCRT, Remmina, `.rdp` files, `~/.ssh/config` and CSV (Royal TS, Termius and others). Folders are kept and existing sessions are never overwritten.
 - Session backup and export, without passwords.
@@ -165,24 +176,24 @@ When a connection uses an insecure protocol version, the tab shows an open padlo
 
 ## Downloads
 
-Current version: **1.0.0-beta.7**. All versions are on [Releases](https://github.com/khainzero/nexo/releases).
+Current version: **1.0.0-beta.8**. All versions are on [Releases](https://github.com/khainzero/nexo/releases).
 
 | System | File |
 | --- | --- |
-| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.7_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_universal.dmg) |
-| **Windows** (installer) | [Nexo_1.0.0-beta.7_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_x64-setup.exe) |
-| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.7_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_x64-portable.zip) |
-| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.7_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_amd64.deb) |
-| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.7-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo-1.0.0-beta.7-1.x86_64.rpm) |
-| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.7-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/nexo-1.0.0beta.7-1-x86_64.pkg.tar.zst) |
-| **Linux** any distribution | [Nexo_1.0.0-beta.7_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_amd64.AppImage) |
-| **Source code** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.7_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.7/Nexo_1.0.0-beta.7_source.zip) |
+| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.8_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_universal.dmg) |
+| **Windows** (installer) | [Nexo_1.0.0-beta.8_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_x64-setup.exe) |
+| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.8_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_x64-portable.zip) |
+| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.8_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_amd64.deb) |
+| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.8-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo-1.0.0-beta.8-1.x86_64.rpm) |
+| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.8-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/nexo-1.0.0beta.8-1-x86_64.pkg.tar.zst) |
+| **Linux** any distribution | [Nexo_1.0.0-beta.8_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_amd64.AppImage) |
+| **Source code** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.8_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_source.zip) |
 
 ## Requirements
 
-- **macOS** 10.15 or later, Intel or Apple Silicon.
+- **macOS** 13 or later, Intel or Apple Silicon. It can be installed on macOS 11 and 12, but has not been tested there.
 - **Windows** 10 or 11, 64-bit. The portable version requires WebView2, included in Windows 11 and up-to-date Windows 10; the installer adds it if missing.
-- **Linux** 64-bit with WebKitGTK 4.1 (Ubuntu 22.04, Debian 12, Fedora 38 or later).
+- **Linux** 64-bit with WebKitGTK 4.1 (Ubuntu 22.04, Debian 12, Linux Mint 21, Fedora 43 or later, and Arch).
 
 ## Installation
 
