@@ -37,6 +37,10 @@ The application is native and lightweight (Rust core), with an English and Spani
 
 The highlights of each version. Only the current version is available for download, on [Releases](https://github.com/khainzero/nexo/releases).
 
+### 1.0.0-beta.8.1 · December 30, 2026
+
+Revision of beta 8, with one fix for FTP and SMB: closing a tab that is still connecting now always drops the connection at once.
+
 ### 1.0.0-beta.8 · December 30, 2026
 - **Quick connection**: the lightning button connects without saving anything; the session can be saved later from its tab without dropping the connection.
 - **New session list**: folders inside folders, which can be empty; sessions with an open connection are marked with their protocol color, and the list can be filtered by type, open or favorites.
@@ -176,18 +180,18 @@ When a connection uses an insecure protocol version, the tab shows an open padlo
 
 ## Downloads
 
-Current version: **1.0.0-beta.8**. It is also on [Releases](https://github.com/khainzero/nexo/releases).
+Current version: **1.0.0-beta.8.1**. It is also on [Releases](https://github.com/khainzero/nexo/releases).
 
 | System | File |
 | --- | --- |
-| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.8_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_universal.dmg) |
-| **Windows** (installer) | [Nexo_1.0.0-beta.8_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_x64-setup.exe) |
-| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.8_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_x64-portable.zip) |
-| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.8_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_amd64.deb) |
-| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.8-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo-1.0.0-beta.8-1.x86_64.rpm) |
-| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.8-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/nexo-1.0.0beta.8-1-x86_64.pkg.tar.zst) |
-| **Linux** any distribution | [Nexo_1.0.0-beta.8_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_amd64.AppImage) |
-| **Source code** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.8_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8/Nexo_1.0.0-beta.8_source.zip) |
+| **macOS** (Intel and Apple Silicon) | [Nexo_1.0.0-beta.8.1_universal.dmg](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/Nexo_1.0.0-beta.8.1_universal.dmg) |
+| **Windows** (installer) | [Nexo_1.0.0-beta.8.1_x64-setup.exe](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/Nexo_1.0.0-beta.8.1_x64-setup.exe) |
+| **Windows** (portable, no installation) | [Nexo_1.0.0-beta.8.1_x64-portable.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/Nexo_1.0.0-beta.8.1_x64-portable.zip) |
+| **Linux** Debian, Ubuntu and derivatives | [Nexo_1.0.0-beta.8.1_amd64.deb](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/Nexo_1.0.0-beta.8.1_amd64.deb) |
+| **Linux** Fedora, RHEL, openSUSE | [Nexo-1.0.0-beta.8.1-1.x86_64.rpm](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/Nexo-1.0.0-beta.8.1-1.x86_64.rpm) |
+| **Linux** Arch, Manjaro, EndeavourOS | [nexo-1.0.0beta.8.1-1-x86_64.pkg.tar.zst](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/nexo-1.0.0beta.8.1-1-x86_64.pkg.tar.zst) |
+| **Linux** any distribution | [Nexo_1.0.0-beta.8.1_amd64.AppImage](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/Nexo_1.0.0-beta.8.1_amd64.AppImage) |
+| **Source code** (GPL-3.0-or-later) | [Nexo_1.0.0-beta.8.1_source.zip](https://github.com/khainzero/nexo/releases/download/v1.0.0-beta.8.1/Nexo_1.0.0-beta.8.1_source.zip) |
 
 ## Requirements
 
