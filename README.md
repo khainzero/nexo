@@ -33,7 +33,7 @@ La aplicación es nativa y ligera (núcleo en Rust), con interfaz en español e 
 
 ## Historial de cambios
 
-Lo más importante de cada versión. El detalle completo está en [Releases](https://github.com/khainzero/nexo/releases).
+Lo más importante de cada versión. Para descargar está solo la versión actual, en [Releases](https://github.com/khainzero/nexo/releases).
 
 ### 1.0.0-beta.8 · 30 de diciembre de 2026
 - **Conexión rápida**: el botón del rayo conecta sin guardar nada; la sesión se puede guardar después desde la pestaña, sin cortar la conexión.
@@ -174,7 +174,7 @@ Cuando una conexión usa una versión insegura del protocolo, la pestaña muestr
 
 ## Descargas
 
-Versión actual: **1.0.0-beta.8**. Todas las versiones están en [Releases](https://github.com/khainzero/nexo/releases).
+Versión actual: **1.0.0-beta.8**. También está en [Releases](https://github.com/khainzero/nexo/releases).
 
 | Sistema | Archivo |
 | --- | --- |
@@ -211,4 +211,4 @@ Este repositorio publica las versiones de Nexo.
 
 Nexo es software libre, publicado bajo la [GNU General Public License v3.0 o posterior](LICENSE) (`GPL-3.0-or-later`). Copyright © 2026 Khain Zero.
 
-El código fuente correspondiente a cada versión, desde la 1.0.0-beta.6, se adjunta como archivo `Nexo_<versión>_source.zip` en su release. Las licencias de los componentes de terceros se incluyen en la app (Ayuda › Información del sistema) y en [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+El código fuente de la versión publicada se adjunta como archivo `Nexo_<versión>_source.zip` en su release. Las licencias de los componentes de terceros se incluyen en la app (Ayuda › Información del sistema) y en [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).

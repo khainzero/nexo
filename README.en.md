@@ -35,7 +35,7 @@ The application is native and lightweight (Rust core), with an English and Spani
 
 ## Changelog
 
-The highlights of each version. Full details are on [Releases](https://github.com/khainzero/nexo/releases).
+The highlights of each version. Only the current version is available for download, on [Releases](https://github.com/khainzero/nexo/releases).
 
 ### 1.0.0-beta.8 · December 30, 2026
 - **Quick connection**: the lightning button connects without saving anything; the session can be saved later from its tab without dropping the connection.
@@ -176,7 +176,7 @@ When a connection uses an insecure protocol version, the tab shows an open padlo
 
 ## Downloads
 
-Current version: **1.0.0-beta.8**. All versions are on [Releases](https://github.com/khainzero/nexo/releases).
+Current version: **1.0.0-beta.8**. It is also on [Releases](https://github.com/khainzero/nexo/releases).
 
 | System | File |
 | --- | --- |
@@ -213,4 +213,4 @@ This repository publishes Nexo releases.
 
 Nexo is free software, released under the [GNU General Public License v3.0 or later](LICENSE) (`GPL-3.0-or-later`). Copyright © 2026 Khain Zero.
 
-The corresponding source code for each version, starting with 1.0.0-beta.6, is attached to its release as `Nexo_<version>_source.zip`. Third-party component licenses are included in the app (Help › System information) and in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+The source code of the published version is attached to its release as `Nexo_<version>_source.zip`. Third-party component licenses are included in the app (Help › System information) and in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
